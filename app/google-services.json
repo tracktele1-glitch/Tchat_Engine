@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "895907985565",
+    "project_id": "chatapp-5693a110",
+    "storage_bucket": "chatapp-5693a110.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:895907985565:android:98477f5bface94f4b9fc74",
+        "android_client_info": {
+          "package_name": "com.tracktele.chatengine"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkAPo8YYqBnKHuGZbJUjvmnfPJkJ_Emrk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
